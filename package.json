@@ -27,14 +27,14 @@
     "@prisma/client": "^6.19.3",
     "bcryptjs": "^2.4.3",
     "jsonwebtoken": "^9.0.3",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "vue": "latest"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^5.4.1",
     "@bg-dev/nuxt-naiveui": "2.0.0",
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/tabler": "^1.2.47",
+    "@iconify-json/tabler": "^1.2.49",
     "@nuxtjs/robots": "^5.7.1",
     "@nuxtjs/sitemap": "^7.6.2",
     "@types/bcryptjs": "^2.4.6",
